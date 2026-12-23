@@ -157,7 +157,7 @@ $('settings').onclick=()=>{
 };
 async function init(){
  gate('boot');$('code').value=inviteFromLink();
- try{const c=await (await fetch(ENDPOINT,{credentials:'omit'})).json();if(c.service!=='whatup-pages'||!c.ready){gate('offline');return;}gate(localStorage.getItem(KEY)?'unlock':'join');}
+ try{const c=await (await fetch(ENDPOINT+'?check='+Date.now(),{credentials:'omit',cache:'no-store'})).json();if(c.service!=='whatup-pages'||!c.ready){gate('offline');return;}gate(localStorage.getItem(KEY)?'unlock':'join');}
  catch{gate('offline','The chat backend is not ready. Try again later.');}
 }
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
