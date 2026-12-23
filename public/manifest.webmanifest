@@ -1,0 +1,1 @@
+{"id":"/","name":"WhatUp","short_name":"WhatUp","description":"A private text messenger for friends.","start_url":"/","scope":"/","display":"standalone","background_color":"#161b29","theme_color":"#161b29","icons":[{"src":"/icon.png","sizes":"192x192","type":"image/png"},{"src":"/icon-512.png","sizes":"512x512","type":"image/png"}]}
