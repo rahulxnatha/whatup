@@ -2,7 +2,10 @@
 
 No calls, contacts upload, passwords in Google Sheets, or public chat directory. A member invite and each device link can be redeemed once. New browsers see the same account's complete direct and group inbox. The local password encrypts the browser's saved session token; it is **not** an account password and cannot recover a device. Text reaches Google Sheets in readable form; the owner can read it. **No end-to-end encryption**. Use only for low-stakes chat with people who know this.
 
-This kit is **not deployed**. The owner must authorize a new Google Sheet and run the relay at a stable HTTPS origin before inviting friends. Do not use your Split spreadsheet. Keep the WhatUp Sheet owner-only; do not share it with participants. No costs or hosting account are included or assumed.
+## Which version is this?
+
+- The [GitHub Pages pilot](https://rahulxnatha.github.io/whatup/) is served from [`gh-pages`](https://github.com/rahulxnatha/whatup/tree/gh-pages). It is invite-only and does **not** have closed-app push notifications.
+- The instructions below are for the **separate Node.js relay kit on `main`**, not the GitHub Pages deployment. Running that version requires its own Google Sheet and an HTTPS relay. It has not been deployed as part of the Pages pilot. Do not use your Split spreadsheet. Keep the WhatUp Sheet owner-only; do not share it with participants. No costs or hosting account are included or assumed.
 
 ## 1. Prepare the relay's local settings
 
